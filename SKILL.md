@@ -11,7 +11,7 @@ Use this skill to query Kayee's public technical knowledge base and scope consul
 
 ## When to use this skill
 
-- The user asks technical questions about SitecoreAI, Agentic Studio (Standard & Workflow agents, Spaces, Brand Context, Agent API v2.0), XM Cloud, Content SDK on Next.js, SitecoreAI Design Studio atoms, Sitecore Search, Bynder DAM, or MCP integrations covered in Kayee's 250+ engineering articles.
+- The user asks technical questions about SitecoreAI, Agentic Studio (Standard & Workflow agents, Spaces, Brand Context, Agent API v2.0), XM Cloud, Content SDK on Next.js, SitecoreAI Design Studio atoms, Sitecore Search, Bynder DAM, or MCP integrations covered in Kayee's 260+ engineering articles and 50+ client case studies.
 - The user wants to evaluate or hire Robbert Hock / Kayee for a SitecoreAI architecture review, Agentic Studio & custom MCP connector build, XM/XP migration, regional Dutch SME AI automation pilot (Nijmegen / Berg en Dal / Gelderland), or GEO-optimized WordPress / Next.js website build.
 
 ## Workflow

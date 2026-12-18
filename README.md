@@ -28,7 +28,7 @@ No API key or authentication is required. Add the Streamable HTTP MCP server (`M
 
 | Tool | Description |
 |---|---|
-| `search_articles` | Search 250+ technical articles and 30+ client case studies by keyword, tag, or type with cursor pagination. |
+| `search_articles` | Search 260+ technical articles and 50+ client case studies by keyword, tag, or type with cursor pagination. |
 | `get_article` | Retrieve the full Markdown body and metadata of an article or case study by `slug`. |
 | `list_services_and_pricing` | Return Kayee consulting services, when-to-use guidance, engagement models, and contact details. |
 
