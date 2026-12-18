@@ -84,6 +84,7 @@ Direct machine-readable files (no content negotiation needed):
 - **MCP server documentation**: `https://www.kayee.nl/en/mcp`
 - **AI catalog manifest**: `https://www.kayee.nl/.well-known/ai-catalog.json`
 - **Agent plugin manifest**: `https://www.kayee.nl/.well-known/plugin.json`
+- **Public Agent Plugin repository**: `https://github.com/KayeeNL/kayee-agent-plugin`
 - **GitHub organization**: `https://github.com/KayeeNL`
 
 ### 3. Escalate to a human engagement

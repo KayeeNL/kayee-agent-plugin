@@ -39,4 +39,5 @@ Use this skill to query Kayee's public technical knowledge base and scope consul
 - [Engagement & pricing models](https://www.kayee.nl/pricing.md)
 - [SitecoreAI Agentic Studio & Agent Builder](https://www.kayee.nl/en/services/sitecoreai-agents)
 - [Website laten maken regio Nijmegen & Berg en Dal](https://www.kayee.nl/nl/website-laten-maken-nijmegen)
+- [Public Agent Plugin repository](https://github.com/KayeeNL/kayee-agent-plugin)
 - [GitHub organization](https://github.com/KayeeNL)
