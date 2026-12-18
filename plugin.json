@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "kayee",
+  "displayName": "Kayee",
+  "version": "1.0.0",
+  "description": "Search 250+ SitecoreAI, XM Cloud, Bynder DAM, and AI engineering articles, 30+ client case studies, and Kayee consulting engagement models via MCP and portable Agent Skills.",
+  "author": {
+    "name": "Robbert Hock",
+    "email": "info@kayee.nl",
+    "url": "https://www.kayee.nl"
+  },
+  "homepage": "https://www.kayee.nl/en/mcp",
+  "repository": "https://github.com/KayeeNL/kayee-agent-plugin",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://www.kayee.nl/en/privacy",
+  "keywords": [
+    "sitecore",
+    "sitecoreai",
+    "xm-cloud",
+    "mcp",
+    "ai-agents",
+    "bynder",
+    "nextjs"
+  ]
+}
