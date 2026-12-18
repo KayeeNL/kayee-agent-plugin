@@ -1,5 +1,7 @@
 # Kayee Agent Plugin
 
+[![mcptry](https://mcptry.com/badge/nl.kayee/mcp)](https://mcptry.com/servers/nl.kayee/mcp)
+
 Official Agent Plugin, portable Agent Skill (`SKILL.md`), and AI coding agent instructions (`AGENTS.md` / `.cursorrules`) for [Kayee](https://www.kayee.nl) — the independent digital consultancy of **Robbert Hock** (17× consecutive Sitecore MVP 2010–2026).
 
 ## What is included
