@@ -7,11 +7,10 @@ Official Agent Plugin, portable Agent Skill (`SKILL.md`), and AI coding agent in
 - **[`plugin.json`](./plugin.json)** — Valid [Agent Plugins](https://agent-plugins.org/specification) v1.1.0 manifest.
 - **[`AGENTS.md`](./AGENTS.md)** — Concrete when-to-use criteria, non-fit exclusions, and exact MCP / REST / Markdown API call instructions for AI coding agents.
 - **[`.cursorrules`](./.cursorrules)** — Concise Cursor and AI IDE rules for interacting with Kayee's public knowledge base and MCP server.
-- **[`SKILL.md`](./SKILL.md)** & **4 focused Agent Skills under `skills/`**:
+- **[`SKILL.md`](./SKILL.md)** & **3 focused Agent Skills under `skills/`**:
   - [`skills/kayee/SKILL.md`](./skills/kayee/SKILL.md) — General Kayee knowledge base research & consulting scoping
   - [`skills/sitecoreai-migration/SKILL.md`](./skills/sitecoreai-migration/SKILL.md) — Sitecore XM/XP to SitecoreAI migration framework (Pathway vs. scripted, Content SDK on Next.js)
   - [`skills/sitecoreai-agentic-studio/SKILL.md`](./skills/sitecoreai-agentic-studio/SKILL.md) — SitecoreAI Agentic Studio, Brand Context, custom OAuth MCP connectors, and Bynder DAM
-  - [`skills/sme-ai-automation-nl/SKILL.md`](./skills/sme-ai-automation-nl/SKILL.md) — Dutch SME AI workflow automation (n8n, Make, Power Automate, EU/GDPR RAG, fixed-price pilots)
 
 ## Install via skills.sh
 
