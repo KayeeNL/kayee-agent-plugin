@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "nl.kayee/mcp",
+  "title": "Kayee Knowledge & Architecture MCP Server",
+  "description": "Search 260+ SitecoreAI, XM Cloud, Bynder DAM, and AI articles plus 50+ case studies and services.",
+  "version": "1.1.1",
+  "websiteUrl": "https://www.kayee.nl/en/mcp",
+  "icons": [
+    {
+      "src": "https://www.kayee.nl/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["180x180"]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/KayeeNL/kayee-agent-plugin",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.kayee.nl/api/mcp"
+    }
+  ]
+}
